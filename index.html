@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -12,75 +12,120 @@
     />
   </head>
   <body>
-    <div class="container">
+    <article class="container" data-testid="test-profile-card">
       <div class="glassCard profileCard">
-        <div class="profileImageContainer" data-testid="profilePicture">
-          <img src="./images/profile.jpg" alt="profile" class="profileImage" />
+        <div class="profileImageContainer" data-testid="test-user-avatar">
+          <figure>
+            <img
+              src="./images/profile.jpg"
+              alt="profile"
+              class="profileImage"
+            />
+          </figure>
         </div>
 
         <div class="profileContent">
-          <h1 data-testid="fullName">Ayomide Olaniyan</h1>
-          <h2 data-testid="jobTitle">Frontend Web Developer</h2>
-          <p class="shortBio" data-testid="shortBio">
-            Hi, I'm Ayomide — a developer with a strong focus on frontend technologies like React, Next.js, Tailwind CSS, and JavaScript. I love translating designs into responsive, accessible interfaces and bringing backend functionality to life using platforms like Supabase and Firebase.
-
-My approach combines clean code with stunning visuals, ensuring every project is both functional and beautiful.
-
-When I'm not coding, you'll find me exploring new technologies, playing football or saxophone.
+          <h2 data-testid="fullName" data-testid="test-user-name">
+            Ayomide Olaniyan
+          </h2>
+          <h3 data-testid="jobTitle">Frontend Web Developer</h3>
+          <p class="shortBio" data-testid="test-user-bio">
+            Hi, I'm Ayomide — a developer with a strong focus on frontend
+            technologies like React, Next.js, Tailwind CSS, and JavaScript. I
+            love translating designs into responsive, accessible interfaces and
+            bringing backend functionality to life using platforms like Supabase
+            and Firebase. My approach combines clean code with stunning visuals,
+            ensuring every project is both functional and beautiful. When I'm
+            not coding, you'll find me exploring new technologies, playing
+            football or saxophone.
           </p>
         </div>
 
+        <div class="section">
+          <section data-testid="test-user-dislikes">
+            <p>Dislikes</p>
+            <ul>
+              <li>Poor UX</li>
+              <li>Slow websites</li>
+              <li>Messy code</li>
+            </ul>
+          </section>
+          <section data-testid="test-user-hobbies">
+            <p>Hobbies</p>
+            <ul>
+              <li>Saxophone</li>
+              <li>Football</li>
+              <li>Gaming</li>
+            </ul>
+          </section>
+        </div>
+
         <div class="profileLocation">
-          <div class="currentLocation" data-testid="currentLocation">
+          <div class="currentLocation">
             <i class="fa-solid fa-location-dot"></i>
             <span>Akure, Ondo State.</span>
           </div>
           <span>•</span>
-          <div data-testid="currentTimeUTC" class="currentTime timeChip">
+          <div class="currentTime timeChip">
             <i class="fa-regular fa-clock"></i>
-            <span id="time">Current Time: 12:00 PM</span>
+            <span id="time" data-testid="test-user-time"
+              >Current Time: 12:00 PM</span
+            >
           </div>
         </div>
 
-        <div class="socialLinks" data-testid="socialLinks">
-          <a
-            href="mailto:ayomiolaniyan@gmail.com"
-            class="socialIcon"
-            data-testid="emailAddress"
-            aria-label="Email"
-          >
-            <i class="fa-regular fa-envelope"></i>
-          </a>
-          <a
-            href="https://github.com/Ayomidejhay"
-            class="socialIcon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Github"
-          >
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a
-            href="www.linkedin.com/in/ayomide-olaniyan-ba52ba1ab"
-            class="socialIcon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-          >
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a
-            href="https://x.com/Ayomidejhay"
-            class="socialIcon"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Twitter"
-          >
-            <i class="fa-brands fa-twitter"></i>
-          </a>
+        <div class="socialLinks" data-testid="test-user-social-links">
+          <ul>
+            <li>
+              <a
+                href="mailto:ayomiolaniyan@gmail.com"
+                class="socialIcon"
+                data-testid="test-user-social-email"
+                aria-label="Email"
+              >
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Ayomidejhay"
+                class="socialIcon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Github"
+                data-testid="test-user-social-github"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="www.linkedin.com/in/ayomide-olaniyan-ba52ba1ab"
+                class="socialIcon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                data-testid="test-user-social-linkedin"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://x.com/Ayomidejhay"
+                class="socialIcon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                data-testid="test-user-social-twitter"
+              >
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-    </div>
+    </article>
 
     <script src="./script.js"></script>
   </body>
