@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/lucide.min.js"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="glassCard profileCard">
+        <div class="profileImageContainer" data-testid="profilePicture">
+          <img src="./images/profile.jpg" alt="profile" class="profileImage" />
+        </div>
+
+        <div class="profileContent">
+          <h1 data-testid="fullName">Ayomide Olaniyan</h1>
+          <h2 data-testid="jobTitle">Frontend Web Developer</h2>
+          <p class="shortBio" data-testid="shortBio">
+            Hi, I'm Ayomide — a developer with a strong focus on frontend technologies like React, Next.js, Tailwind CSS, and JavaScript. I love translating designs into responsive, accessible interfaces and bringing backend functionality to life using platforms like Supabase and Firebase.
+
+My approach combines clean code with stunning visuals, ensuring every project is both functional and beautiful.
+
+When I'm not coding, you'll find me exploring new technologies, playing football or saxophone.
+          </p>
+        </div>
+
+        <div class="profileLocation">
+          <div class="currentLocation" data-testid="currentLocation">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Akure, Ondo State.</span>
+          </div>
+          <span>•</span>
+          <div data-testid="currentTimeUTC" class="currentTime timeChip">
+            <i class="fa-regular fa-clock"></i>
+            <span id="time">Current Time: 12:00 PM</span>
+          </div>
+        </div>
+
+        <div class="socialLinks" data-testid="socialLinks">
+          <a
+            href="mailto:ayomiolaniyan@gmail.com"
+            class="socialIcon"
+            data-testid="emailAddress"
+            aria-label="Email"
+          >
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+          <a
+            href="https://github.com/Ayomidejhay"
+            class="socialIcon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Github"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="www.linkedin.com/in/ayomide-olaniyan-ba52ba1ab"
+            class="socialIcon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a
+            href="https://x.com/Ayomidejhay"
+            class="socialIcon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+          >
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

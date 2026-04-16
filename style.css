@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom right, var(--secondary), white);
+  padding: 1.5rem;
+}
+
+.profileCard {
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 1rem;
+  padding: 2rem;
+  animation: fade-in 0.5s ease-in-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.glassCard {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+.profileImageContainer{
+  position: relative;
+  width: 8rem;
+  height: 8rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid white;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease-in-out;
+}
+.profileImageContainer:hover{
+  transform: scale(1.05);
+}
+.profileImage{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profileContent{
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.profileContent h1{
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+.profileContent h2{
+  font-size: 1.125rem;
+  color: #86868b;
+  margin-bottom: 1rem;
+}
+.shortBio{
+  font-size: 0.875rem;
+  color:rgba(26, 26, 26, 0.8) ;
+  margin-bottom: 1rem;
+  line-height: 1.625;
+}
+#mapPin svg{
+  width: 1rem;
+  height: 1rem;
+}
+
+.profileLocation{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  gap: 0.5rem;
+}
+.profileLocation span{
+  margin-left: 0.5rem;
+  margin-left: 0.5rem;
+  color:#86868b;
+}
+
+.currentLocation{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #86868b;
+}
+.currentLocation span{
+  font-size: 0.875rem;
+}
+
+.currentTime{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.timeChip{
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top:0.25rem;
+  padding-bottom: 0.25rem;
+  font-size: 0.875rem;
+  border-radius: 9999px;
+  background-color:#f5f5f7;
+  font-weight: 500;
+  color: #1a1a1a;
+  transition: all 0.3s ease-in-out;
+}
+
+.socialLinks{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.socialIcon {
+  width: 3rem;              
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  border-radius: 9999px; 
+  transition: all 0.3s ease-in-out;
+  color: #1a1a1a;
+}
+
+.socialIcon:hover {
+  transform: scale(1.1);
+  background-color: #f5f5f7;
+}
+
+a{
+  text-decoration: none;
+}
